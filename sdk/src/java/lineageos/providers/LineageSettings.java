@@ -375,7 +375,7 @@ public final class LineageSettings {
             new InclusiveIntegerRangeValidator(0, 86400);
 
     private static final Validator sHardwareKeyActionvalidator =
-            new InclusiveIntegerRangeValidator(0, 25);
+            new InclusiveIntegerRangeValidator(0, 26);
 
     private static final Validator sAlwaysTrueValidator = new Validator() {
         @Override
@@ -1112,6 +1112,7 @@ public final class LineageSettings {
          * 23 - Open app or app shortcut (see KEY_ACTION_LAUNCH_APP_SUFFIX)
          * 24 - Ringer Modes
          * 25 - Ambient display
+         * 26 - System Popup
          */
         public static final String KEY_HOME_LONG_PRESS_ACTION = "key_home_long_press_action";
 
